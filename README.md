@@ -1,5 +1,23 @@
 # OMNI-Q Weird Stuff Machine
 
+[English](#english-overview) · [简体中文](#简体中文) · [日本語](#日本語) · [Français](#français)
+
+### English overview
+
+OMNI-Q is a research prototype for bimanual robotic manipulation. It combines language and visual observations to plan bounded tabletop tasks, then checks and records what happened.
+
+### 简体中文
+
+OMNI-Q 是一个面向双臂机器人操作的研究原型。它结合语言指令和视觉观测来规划范围明确的桌面操作，并核验和记录执行结果。
+
+### 日本語
+
+OMNI-Q は、双腕ロボットによる物体操作の研究用プロトタイプです。言語の指示と視覚情報を組み合わせ、範囲を限定した卓上作業を計画し、その結果を検証して記録します。
+
+### Français
+
+OMNI-Q est un prototype de recherche sur la manipulation robotique à deux bras. Il combine des consignes en langage naturel et des observations visuelles pour planifier des tâches délimitées sur table, puis vérifie et consigne leur résultat.
+
 **OMNI-Q** is a custom Physical AI architecture: language and camera
 observations become a capability graph, bounded robot actions, verification,
 recovery, and a receipt that explains what happened. YOLO is the open-weight
